@@ -220,7 +220,7 @@ a img
 .question
 {
     cursor:         help;
-    color}
+}
 
 ul.info, .info li{margin:0em; list-style:none;display:inline;padding: 0em 0em 0em 1.1em;}
 .info a:link, .info a:visited{background-color:#666; color:white;padding:2px 5px;}
