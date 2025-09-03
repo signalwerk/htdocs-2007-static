@@ -1,4 +1,3 @@
-htdocs-2007
-===========
+# Website Libre Graphics Meeting 2007
 
-Static archive of LGM 2007 website
+Static copy of the 2007 website for the Libre Graphics Meeting (LGM)
